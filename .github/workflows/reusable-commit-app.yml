@@ -82,12 +82,12 @@ jobs:
           echo "gh_pat=$GH_PAT" >> $GITHUB_OUTPUT
 
       - name: Checkout current repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           path: source-repo
 
       - name: Checkout target repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ inputs.repository }}
           token: ${{ steps.get-gh-pat.outputs.gh_pat }}
